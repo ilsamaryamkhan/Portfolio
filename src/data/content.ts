@@ -9,7 +9,7 @@ export const PROFILE = {
   aboutLeft:
     "I'm Ilsa, a software engineering student at GIKI building across the full stack — from AI and computer vision to XR navigation research.",
   aboutRight1:
-    "I ship real products for real clients: AI proctoring platforms, computer-vision pipelines, and cross-platform mobile apps. Right now I'm researching VR/AR teleportation at the University of Calgary through a Mitacs Globalink internship.",
+    "My projects span AI proctoring platforms, computer-vision pipelines, and cross-platform mobile apps. Right now, I'm conducting VR/AR teleportation research under the University of Calgary through a Mitacs Globalink internship.",
   aboutRight2:
     "Beyond code, I lead tech communities — running hackathons, workshops, and the industry bridges that connect my campus to the people building what's next.",
 };
@@ -17,11 +17,11 @@ export const PROFILE = {
 export type SkillGroup = { label: string; items: string[] };
 
 export const SKILL_GROUPS: SkillGroup[] = [
-  { label: "Programming", items: ["Python", "JavaScript", "TypeScript", "C++", "C#", "SQL", "HTML/CSS"] },
+  { label: "Programming", items: ["Python", "Java","JavaScript", "TypeScript", "C++", "C#", "SQL", "HTML/CSS"] },
   { label: "Frontend & Mobile", items: ["React.js", "Next.js", "React Native", "Tailwind CSS", "Figma", "WordPress", "Webflow"] },
   { label: "Backend & APIs", items: ["Node.js", "Flask", "Fastify", "Django", "Prisma", "Socket.io", "JWT Auth", "REST APIs"] },
   { label: "AI/ML & Computer Vision", items: ["TensorFlow", "PyTorch", "Scikit-learn", "OpenCV", "YOLO", "MediaPipe"] },
-  { label: "Databases & DevOps", items: ["PostgreSQL", "MongoDB", "Firebase", "Git", "Linux", "CI/CD", "Agile/Scrum"] },
+  { label: "Databases & DevOps", items: ["PostgreSQL", "MySQL", "Firebase", "Git", "Linux", "CI/CD", "Agile/Scrum"] },
   { label: "Core Expertise", items: ["Full-Stack Development", "Machine Learning", "Computer Vision", "HCI", "XR (AR/VR)", "Real-Time Systems", "Graph Theory & Algorithms", "IoT Prototyping"] },
 ];
 
