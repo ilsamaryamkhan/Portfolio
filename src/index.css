@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  background: #E9DEC6;
+  color: #1A1611;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+html { scroll-behavior: smooth; }
+
+::selection { background: #B5654A; color: #EFE7D6; }
+
+.display-grad {
+  background: linear-gradient(175deg, #2A241C 0%, #4A4339 60%, #6B5D48 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Idle float for the hero bust on touch devices */
+@keyframes magnetFloat {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-0.5deg); }
+  50% { transform: translate3d(0, -14px, 0) rotate(0.5deg); }
+}
+.magnet-float { animation: magnetFloat 5s ease-in-out infinite; }
+
+/* Auto-scroll marquee fallback (mobile / reduced motion off but small screen) */
+@keyframes marqueeRight {
+  0% { transform: translateX(-33.33%); }
+  100% { transform: translateX(0); }
+}
+@keyframes marqueeLeft {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-33.33%); }
+}
+.marquee-auto-right { animation: marqueeRight 40s linear infinite; }
+.marquee-auto-left { animation: marqueeLeft 40s linear infinite; }
